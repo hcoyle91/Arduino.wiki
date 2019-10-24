@@ -1,5 +1,6 @@
 # **Description:**
 
+In this assignment I learned how to use a backpack with an LCD screen. It makes it easier to use and communicate with the LCD screen.
 
 # **Code:**
 
