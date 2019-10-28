@@ -1,1 +1,11 @@
-IMG_4064.JPG
+Description:
+
+For this project I had to create two parts in solidworks using the instructions in the tutorial guide. 
+
+[Hammer](file:///Users/henrycoyle/Downloads/hammer.JPG)
+
+[Candlestick](file:///Users/henrycoyle/Desktop/IMG_4064.JPG)
+
+Reflection:
+
+These two parts were fairly easy to create due to the instructions helping every step of the way. I had trouble creating the handle on the candlestick. It was a new type of sketch. This was a helpful skill to learn.
