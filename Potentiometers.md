@@ -2,7 +2,7 @@
 
 For this small project, used a potentiometer to determine the brightness of an LED and a LCD screen to print how bright the led was. The brightness was printed on a scale of 1-10 on the LCD.
 
-![](file:///C:/Users/hcoyle91/Pictures/Screenshots/Screenshot%20(8).png)
+
 
 # **Code:**
 
